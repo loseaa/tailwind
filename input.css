@@ -1,0 +1,71 @@
+/* tailwind v4最新写法 */
+@import "tailwindcss";
+
+@layer components {
+  .ball {
+    @apply w-15 h-15 block rounded-sm shadow-lg;
+    /* animation: move 0.5s ease-in-out; */
+    /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+  }
+  .boy{
+    @apply ball bg-blue-400 animate-[jumpOff_4s_linear_0.5s_infinite];
+  }
+
+
+}
+
+@keyframes move {
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(400px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes jumpUpAndDown{
+    0% {
+        transform: translateY(0);
+    }
+    12.5% {
+        transform: translateY(-100px);
+    }
+    25%{
+        transform: translateY(0);
+    }
+    37.5% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(0);
+    }
+    62.5% {
+        transform: translateY(-100px);
+    }
+    75% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+@keyframes jumpOff {
+    0% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(50px);
+    }
+    50% {
+        transform: translateX(50px);
+    }
+    75% {
+        transform: translateX(0px);
+    }
+    100%{
+        transform: translateX(0px);
+    }
+}
